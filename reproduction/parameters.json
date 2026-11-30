@@ -1,0 +1,31 @@
+{
+  "protocol": {
+    "liquidation_threshold": 0.83,
+    "liquidation_bonus": 0.05,
+    "low_cap": 0.5,
+    "health_cutoff": 0.95,
+    "debt_threshold": 2000.0,
+    "collateral_threshold": 2000.0,
+    "residual_debt_threshold": 1000.0,
+    "residual_collateral_threshold": 1000.0
+  },
+  "experiment": {
+    "fixed_fee": 5.0,
+    "proportional_fee": 0.0005,
+    "annual_carry_cost": 0.03,
+    "horizon_years": 0.005479452054794521,
+    "candidate_steps": 96,
+    "decision_stride": 4,
+    "cross_account_probability": 0.3
+  },
+  "representative_account": {
+    "debt": 2100.0,
+    "collateral": 2184.0,
+    "cash": 260.0,
+    "top_up": 250.0,
+    "lambda_times_horizon": 24.0,
+    "log_price_band": 0.0025,
+    "annual_sigma": 0.012,
+    "exit_probability_bound": 0.04
+  }
+}
